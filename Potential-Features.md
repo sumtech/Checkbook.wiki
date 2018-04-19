@@ -1,6 +1,6 @@
 To start with, we are brainstorming the features we would like to see in our application.
 
-Here are some ideas that we have come up with so far.
+Here are some ideas that we have come up with so far. After we have a full set of features, we will determine what will be added to project for the minimum viable product.
 
 # General
 * Web application
