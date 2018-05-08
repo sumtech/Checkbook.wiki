@@ -17,7 +17,7 @@ Here are some ideas that we have come up with so far. After we have a full set o
 * Management of money accounts
 * Share access to money accounts with multiple user accounts (i.e., with spouse)
 
-# Businesses
+# Businesses / Vendors
 * Management of businesses
 
 # Transactions
@@ -37,3 +37,9 @@ Here are some ideas that we have come up with so far. After we have a full set o
 * Easy movement of money from one budget to another
 * Merging of budgets (put all moneys into one budget)
 * Merging of budget categories (put all budgets into one budget category)
+
+# Investments / Liabilities
+
+# Bank Account Integration
+
+# Reports
