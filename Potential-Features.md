@@ -10,15 +10,29 @@ Here are some ideas that we have come up with so far. After we have a full set o
 * Use design/colors to distinguish between last month, this month, next month, etc. when viewing month- or period-based information.
 
 # User Accounts
-* Creation of new user account
+* Creation of new user account (anyone can create an account)
+** Email address address validation
+* 35 day (or more) free trial
 * Users can only access their own records
+* Manage own profile information
+* Two-factor authentication
+* Appropriate password management (hashing, forgot password, change password)
+* Social integrations
+** Share goals, successes, badges
 
-# Money Accounts
-* Management of money accounts
-* Share access to money accounts with multiple user accounts (i.e., with spouse)
+# Bank Accounts
+* Management of bank accounts
+* Share access to bank accounts with multiple user accounts (i.e., with spouse, mentor)
+** Different permissions for different types of sharing
 
 # Businesses / Vendors
 * Management of businesses
+* Include location(s)
+* Share businesses. Have the ability to have private business entries if not wanting to share.
+** How to handle management of shared businesses?
+* Ability to merge businesses (maybe just admin?)
+* Alternate names used for searches and such
+* Automated consolidation of duplicates
 
 # Transactions
 * Manual entry and management of transactions
@@ -26,6 +40,7 @@ Here are some ideas that we have come up with so far. After we have a full set o
 * Import transactions from bank APIs
 * Import transactions from CSV
 * Reconcile entered transactions with the bank transactions
+* Determine location via device geolocation
 
 # Budgets
 * Management of budget categories
@@ -41,5 +56,6 @@ Here are some ideas that we have come up with so far. After we have a full set o
 # Investments / Liabilities
 
 # Bank Account Integration
+* Link to bank account APIs
 
 # Reports
