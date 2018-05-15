@@ -2,6 +2,13 @@ To start with, we are brainstorming the features we would like to see in our app
 
 Here are some ideas that we have come up with so far. After we have a full set of features, we will determine what will be added to project for the minimum viable product.
 
+# Loose Milestones
+* Alpha - Minimum utility
+* Beta - Minimum viable product (MVP) - could be sold to users
+* Release Candidate (RC) - Feature complete, only need bug hunting and getting ready for initial release
+* Version 1.0 - MVP+, initial release
+* Later - Sometime after initial release
+
 # General
 * Web application
 ** Mobile friendly
@@ -10,28 +17,30 @@ Here are some ideas that we have come up with so far. After we have a full set o
 * Use design/colors to distinguish between last month, this month, next month, etc. when viewing month- or period-based information.
 
 # User Accounts
-* Creation of new user account (anyone can create an account)
-** Email address address validation
-* 35 day (or more) free trial
-* Users can only access their own records
-* Manage own profile information
-* Two-factor authentication
-* Appropriate password management (hashing, forgot password, change password)
-* Social integrations
-** Share goals, successes, badges
+* Creation of new user account (administrator can create an account) - Alpha
+* Creation of new user account (anyone can create an account) - Beta
+** Email address address validation - Beta
+* Appropriate password management (hashing, forgot password, change password) - Beta
+* 35 day (or more) free trial - 1.0
+* Users can only access their own records - Alpha
+* Manage own profile information (Username, email, password) - Alpha
+* Manage own profile information (Other personal info) - Beta
+* Two-factor authentication - Later
+
+* Social integrations (Share goals, successes, badges) - Later
 
 # Bank Accounts
-* Management of bank accounts
-* Share access to bank accounts with multiple user accounts (i.e., with spouse, mentor)
-** Different permissions for different types of sharing
+* Management of bank accounts - Alpha
+* Share access to bank accounts with multiple user accounts (full-access, i.e., with spouse) - Beta
+* Share access to bank accounts with multiple user accounts (read-only, i.e., with mentor) - Later
 
-# Businesses / Vendors
-* Management of businesses
-* Include location(s)
-* Share businesses. Have the ability to have private business entries if not wanting to share.
-** How to handle management of shared businesses?
-* Ability to merge businesses (maybe just admin?)
-* Alternate names used for searches and such
+# Merchants
+* Management of merchant entries - Alpha
+* Include GPS location - Beta
+* Share merchants. Have the ability to have private entries that only one user (or sharer of accounts) sees. - 
+** How to handle management of shared merchants?
+* Ability to merge merchants (maybe just admin?) - 
+* Alternate names used for searches and such - 
 * Automated consolidation of duplicates
 
 # Transactions
@@ -56,6 +65,7 @@ Here are some ideas that we have come up with so far. After we have a full set o
 # Investments / Liabilities
 
 # Bank Account Integration
-* Link to bank account APIs
+* Link to bank account APIs - Later
+* View current bank account balances - Later
 
 # Reports
