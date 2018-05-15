@@ -4,4 +4,3 @@ We are using this project as a learning experience.
 * We are building our portfolios.
 * Complexity should not exceed our capacity to learn and apply well.
 * Sandboxing is encouraged.
-* We will use good principles for design and development for the main product.
